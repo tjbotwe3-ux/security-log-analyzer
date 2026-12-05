@@ -33,7 +33,7 @@ Security Alerts & Reports
 
 ## Example Detection Scenario
 
-The following simulated authentication logs demonstrate the type of activity the tool is being designed to detect.
+The following  authentication logs show the type of activity the tool is being made to detect.
 
 | Timestamp | Source IP | Event |
 |---|---|---|
@@ -54,9 +54,9 @@ Failed Attempts: 5
 Time Span: 12 seconds
 ```
 
-Repeated authentication failures within a short period may indicate an attempted brute-force attack. Additional investigation is necessary to confirm malicious activity.
+Repeated authentication failures within a short period of time may indicate an attempted brute-force attack. More investigation is needed to confirm malicious activity.
 
-## Technologies
+## Technology Used
 
 - Python
 - Visual Studio Code
@@ -64,7 +64,7 @@ Repeated authentication failures within a short period may indicate an attempted
 - Regular Expressions (Regex)
 - macOS
 
-## Development Roadmap
+## Development Map
 
 - [ ] Development environment setup
 - [ ] Simulated authentication log creation
@@ -75,7 +75,7 @@ Repeated authentication failures within a short period may indicate an attempted
 - [ ] Testing and validation
 - [ ] Final documentation
 
-## Learning Outcomes
+## Outcomes/Objectives
 
 - Security monitoring and event analysis
 - Authentication log investigation
@@ -84,6 +84,6 @@ Repeated authentication failures within a short period may indicate an attempted
 - SOC investigation workflows
 - Git version control and technical documentation
 
-## Development Journal
+
 
 This section will document the development process, technical decisions, challenges, testing results, and lessons learned throughout the project.
